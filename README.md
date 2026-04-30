@@ -28,7 +28,7 @@ npm run dev
 ## Environment
 
 ```
-VITE_API_BASE_URL= https://insighta-be3.onrender.com
+VITE_API_BASE_URL= https://stage3-backendnew.onrender.com/
 ```
 
 ## Authentication
