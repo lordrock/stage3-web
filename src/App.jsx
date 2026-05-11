@@ -5,6 +5,7 @@ import Profiles from "./pages/Profiles";
 import ProfileDetail from "./pages/ProfileDetail";
 import Search from "./pages/Search";
 import Account from "./pages/Account";
+import SavedQueries from "./pages/SavedQueries";
 import "./App.css";
 
 export default function App() {
@@ -20,6 +21,7 @@ export default function App() {
           <Link to="/profiles">Profiles</Link>
           <Link to="/search">Search</Link>
           <Link to="/account">Account</Link>
+          <Link to="/queries">Saved Queries</Link>
         </div>
       </nav>
 
@@ -32,6 +34,7 @@ export default function App() {
           <Route path="/search" element={<Search />} />
           <Route path="/account" element={<Account />} />
           <Route path="/auth/success" element={<Dashboard />} />
+          <Route path="/queries" element={<SavedQueries />} />
         </Routes>
       </main>
     </div>
